@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I am</h3>
+            <h1>Rahul Kumar</h1>
+            <h2>Engineering Student</h2>
+            <p>
+                I am a passionate engineering student interested
+                in programming, web development and technology.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am an engineering student with an interest in
+            software development and problem solving.
+            I enjoy learning new technologies and creating
+            useful applications.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="card">
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p>Computer Science Engineering</p>
+            <p>ABC Engineering College</p>
+            <p>2022 - 2026</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>XYZ Junior College</p>
+            <p>2020 - 2022</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>C Programming</span>
+            <span>SQL</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="card">
+            <h3>Engineering Student Result System</h3>
+            <p>
+                A web application to display student marks,
+                percentage and pass/fail results.
+            </p>
+            <p>Technologies: HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal website to showcase my education,
+                skills and projects.
+            </p>
+            <p>Technologies: HTML, CSS, JavaScript</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: rahul@example.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Location: Andhra Pradesh, India</p>
+
+        <form id="contactForm">
+            <input type="text" id="visitorName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="visitorEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+        </form>
+
+        <p id="response"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Rahul Kumar | Engineering Student Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
